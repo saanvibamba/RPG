@@ -1,0 +1,68 @@
+# ===============================
+# Unity generated folders
+# ===============================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+Packages/
+ProjectSettings/
+
+# ===============================
+# MemoryCaptures (Unity 2020+)
+# ===============================
+[Mm]emoryCaptures/
+
+# ===============================
+# Asset meta data cache
+# ===============================
+[Aa]ssets/**/[Cc]ache/
+
+# ===============================
+# Visual Studio / VS Code
+# ===============================
+.vscode/
+.vs/
+*.csproj
+*.sln
+*.user
+*.userprefs
+*.pidb
+*.booproj
+
+# ===============================
+# OS generated files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Unity Addressables
+# ===============================
+[Aa]ssets/[Aa]ddressableAssetsData/*/*.bin*
+
+# ===============================
+# Crash reports
+# ===============================
+sysinfo.txt
+
+# ===============================
+# Build outputs
+# ===============================
+*.apk
+*.aab
+*.unitypackage
+
+# Unity project lives in "RPG Project/"
+RPG Project/[Ll]ibrary/
+RPG Project/[Tt]emp/
+RPG Project/[Oo]bj/
+RPG Project/[Bb]uild/
+RPG Project/[Bb]uilds/
+RPG Project/[Ll]ogs/
+RPG Project/[Uu]ser[Ss]ettings/
+RPG Project/[Mm]emoryCaptures/
+RPG Project/[Aa]ssets/**/[Cc]ache/
