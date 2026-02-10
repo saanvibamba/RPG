@@ -9,7 +9,7 @@ const config = {
 new Phaser.Game(config);
 
 function create() {
-  this.add.text(20, 20, "Booted ✅ Next: character select!", {
+  this.add.text(20, 20, "Booted! Next: character select!", {
     fontFamily: "system-ui, -apple-system, Segoe UI, Roboto, Arial",
     fontSize: "20px",
     color: "#e0fbfc"
